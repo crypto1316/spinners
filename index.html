@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Bootstrap Spinners</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+
+  <style>
+    body {
+      background: #f4f6f9;
+      padding: 40px;
+      text-align: center;
+    }
+    h4 {
+      margin-top: 30px;
+      margin-bottom: 15px;
+    }
+    .box div {
+      margin: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+<h2>Bootstrap Spinners - All Types</h2>
+
+<!-- 1. Spinner Border (Default) -->
+<h4>Spinner Border</h4>
+<div class="box">
+  <div class="spinner-border text-primary"></div>
+  <div class="spinner-border text-success"></div>
+  <div class="spinner-border text-danger"></div>
+  <div class="spinner-border text-warning"></div>
+  <div class="spinner-border text-info"></div>
+  <div class="spinner-border text-dark"></div>
+</div>
+
+<!-- 2. Spinner Grow -->
+<h4>Spinner Grow</h4>
+<div class="box">
+  <div class="spinner-grow text-primary"></div>
+  <div class="spinner-grow text-success"></div>
+  <div class="spinner-grow text-danger"></div>
+  <div class="spinner-grow text-warning"></div>
+  <div class="spinner-grow text-info"></div>
+  <div class="spinner-grow text-dark"></div>
+</div>
+
+<!-- 3. Small Spinners -->
+<h4>Small Spinners</h4>
+<div class="box">
+  <div class="spinner-border spinner-border-sm text-primary"></div>
+  <div class="spinner-grow spinner-grow-sm text-success"></div>
+</div>
+
+<!-- 4. Alignment -->
+<h4>Alignment</h4>
+<div class="d-flex justify-content-center">
+  <div class="spinner-border text-primary"></div>
+</div>
+
+<br>
+
+<div class="d-flex justify-content-between">
+  <div class="spinner-grow text-success"></div>
+  <div class="spinner-grow text-danger"></div>
+</div>
+
+<!-- 5. Spinner inside Button -->
+<h4>Spinner in Button</h4>
+<button class="btn btn-primary" disabled>
+  <span class="spinner-border spinner-border-sm"></span>
+  Loading...
+</button>
+
+<button class="btn btn-success" disabled>
+  <span class="spinner-grow spinner-grow-sm"></span>
+  Please wait
+</button>
+
+<!-- 6. With Text -->
+<h4>Spinner with Text</h4>
+<div>
+  <div class="spinner-border text-primary"></div>
+  <p>Loading...</p>
+</div>
+
+<div>
+  <div class="spinner-grow text-danger"></div>
+  <p>Processing...</p>
+</div>
+
+</body>
+</html>
